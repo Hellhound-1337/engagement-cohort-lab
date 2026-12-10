@@ -1,0 +1,285 @@
+{
+  "schema": "m02-uci-purchase-only-v1",
+  "source": {
+    "name": "Chen (2015), Online Retail, UCI Machine Learning Repository",
+    "catalog": "https://archive.ics.uci.edu/dataset/352/online+retail",
+    "doi": "https://doi.org/10.24432/C5BW33",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "archive_sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b"
+  },
+  "eligibility": {
+    "source_rows": 541909,
+    "excluded_invoice_code": 9291,
+    "excluded_nonpositive": 2515,
+    "excluded_malformed": 0,
+    "excluded_customer_id": 132219,
+    "positive_eligible_line_rows_all_dates": 397884
+  },
+  "oracle": "in-memory SQLite GROUP BY and self-join agree for all complete cells",
+  "cells": [
+    {
+      "cohort": "2011-01",
+      "horizon": 1,
+      "target": "2011-02",
+      "state": "published",
+      "eligible": 417,
+      "returned": 92
+    },
+    {
+      "cohort": "2011-01",
+      "horizon": 2,
+      "target": "2011-03",
+      "state": "published",
+      "eligible": 417,
+      "returned": 111
+    },
+    {
+      "cohort": "2011-01",
+      "horizon": 3,
+      "target": "2011-04",
+      "state": "published",
+      "eligible": 417,
+      "returned": 96
+    },
+    {
+      "cohort": "2011-02",
+      "horizon": 1,
+      "target": "2011-03",
+      "state": "published",
+      "eligible": 380,
+      "returned": 71
+    },
+    {
+      "cohort": "2011-02",
+      "horizon": 2,
+      "target": "2011-04",
+      "state": "published",
+      "eligible": 380,
+      "returned": 71
+    },
+    {
+      "cohort": "2011-02",
+      "horizon": 3,
+      "target": "2011-05",
+      "state": "published",
+      "eligible": 380,
+      "returned": 108
+    },
+    {
+      "cohort": "2011-03",
+      "horizon": 1,
+      "target": "2011-04",
+      "state": "published",
+      "eligible": 452,
+      "returned": 68
+    },
+    {
+      "cohort": "2011-03",
+      "horizon": 2,
+      "target": "2011-05",
+      "state": "published",
+      "eligible": 452,
+      "returned": 114
+    },
+    {
+      "cohort": "2011-03",
+      "horizon": 3,
+      "target": "2011-06",
+      "state": "published",
+      "eligible": 452,
+      "returned": 90
+    },
+    {
+      "cohort": "2011-04",
+      "horizon": 1,
+      "target": "2011-05",
+      "state": "published",
+      "eligible": 300,
+      "returned": 64
+    },
+    {
+      "cohort": "2011-04",
+      "horizon": 2,
+      "target": "2011-06",
+      "state": "published",
+      "eligible": 300,
+      "returned": 61
+    },
+    {
+      "cohort": "2011-04",
+      "horizon": 3,
+      "target": "2011-07",
+      "state": "published",
+      "eligible": 300,
+      "returned": 63
+    },
+    {
+      "cohort": "2011-05",
+      "horizon": 1,
+      "target": "2011-06",
+      "state": "published",
+      "eligible": 284,
+      "returned": 54
+    },
+    {
+      "cohort": "2011-05",
+      "horizon": 2,
+      "target": "2011-07",
+      "state": "published",
+      "eligible": 284,
+      "returned": 49
+    },
+    {
+      "cohort": "2011-05",
+      "horizon": 3,
+      "target": "2011-08",
+      "state": "published",
+      "eligible": 284,
+      "returned": 49
+    },
+    {
+      "cohort": "2011-06",
+      "horizon": 1,
+      "target": "2011-07",
+      "state": "published",
+      "eligible": 242,
+      "returned": 42
+    },
+    {
+      "cohort": "2011-06",
+      "horizon": 2,
+      "target": "2011-08",
+      "state": "published",
+      "eligible": 242,
+      "returned": 38
+    },
+    {
+      "cohort": "2011-06",
+      "horizon": 3,
+      "target": "2011-09",
+      "state": "published",
+      "eligible": 242,
+      "returned": 64
+    },
+    {
+      "cohort": "2011-07",
+      "horizon": 1,
+      "target": "2011-08",
+      "state": "published",
+      "eligible": 188,
+      "returned": 34
+    },
+    {
+      "cohort": "2011-07",
+      "horizon": 2,
+      "target": "2011-09",
+      "state": "published",
+      "eligible": 188,
+      "returned": 39
+    },
+    {
+      "cohort": "2011-07",
+      "horizon": 3,
+      "target": "2011-10",
+      "state": "published",
+      "eligible": 188,
+      "returned": 42
+    },
+    {
+      "cohort": "2011-08",
+      "horizon": 1,
+      "target": "2011-09",
+      "state": "published",
+      "eligible": 169,
+      "returned": 35
+    },
+    {
+      "cohort": "2011-08",
+      "horizon": 2,
+      "target": "2011-10",
+      "state": "published",
+      "eligible": 169,
+      "returned": 42
+    },
+    {
+      "cohort": "2011-08",
+      "horizon": 3,
+      "target": "2011-11",
+      "state": "published",
+      "eligible": 169,
+      "returned": 41
+    },
+    {
+      "cohort": "2011-09",
+      "horizon": 1,
+      "target": "2011-10",
+      "state": "published",
+      "eligible": 299,
+      "returned": 70
+    },
+    {
+      "cohort": "2011-09",
+      "horizon": 2,
+      "target": "2011-11",
+      "state": "published",
+      "eligible": 299,
+      "returned": 90
+    },
+    {
+      "cohort": "2011-09",
+      "horizon": 3,
+      "target": "2011-12",
+      "state": "incomplete",
+      "eligible": null,
+      "returned": null
+    },
+    {
+      "cohort": "2011-10",
+      "horizon": 1,
+      "target": "2011-11",
+      "state": "published",
+      "eligible": 358,
+      "returned": 86
+    },
+    {
+      "cohort": "2011-10",
+      "horizon": 2,
+      "target": "2011-12",
+      "state": "incomplete",
+      "eligible": null,
+      "returned": null
+    },
+    {
+      "cohort": "2011-10",
+      "horizon": 3,
+      "target": "2012-01",
+      "state": "incomplete",
+      "eligible": null,
+      "returned": null
+    },
+    {
+      "cohort": "2011-11",
+      "horizon": 1,
+      "target": "2011-12",
+      "state": "incomplete",
+      "eligible": null,
+      "returned": null
+    },
+    {
+      "cohort": "2011-11",
+      "horizon": 2,
+      "target": "2012-01",
+      "state": "incomplete",
+      "eligible": null,
+      "returned": null
+    },
+    {
+      "cohort": "2011-11",
+      "horizon": 3,
+      "target": "2012-02",
+      "state": "incomplete",
+      "eligible": null,
+      "returned": null
+    }
+  ]
+}
