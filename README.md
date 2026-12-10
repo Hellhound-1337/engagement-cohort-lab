@@ -2,26 +2,22 @@
 
 Make the denominator explicit at every stage of an engagement funnel. Compare the bundled event fixtures and export the aggregate.
 
+## How the funnel earns its denominators
+
+**Data path.** Validate and map the event table → select UTC acquisition and observation boundaries → anchor each user to their first instance of the entry event → accept subsequent stages only in strict timestamp order and inside the follow-up limit → compare the application counts to an independent SQLite query. The SQL reconstruction uses a window function for the first event and an indexed lookup for the next valid timestamp. A cohort must have both a full acquisition bucket and complete follow-up to enter the comparison. A user with several sessions remains one user; an event count is not the funnel denominator.
+
+**Validation and tradeoff.** On the fictional replay the 212 events and 111 sessions belong to an activity view with 80 active users. The selected funnel is a different question: 40 eligible entry users, then 30 and 20. This is why the final stage is half of entry users but two-thirds of the preceding stage. The separate historical example uses monthly purchase returns, not browser sessions; January’s three offsets are counts at different times, not mutually exclusive groups. A live adapter or acquisition-channel comparison would need its own mapping and checks for late events and completeness.
+
+**Reproduce.** With Python 3.12 (including SQLite) and a browser, run `python3.12 -B app.py --port 0` from the repository root. At the printed address, open `/journey`, select the bundled fictional Journey sample and check the stage counts and percentages. Then inspect the separate purchase cohort report and export an aggregate. Stop with Ctrl+C. The checked historic purchase aggregate is attributed to [UCI Online Retail](https://doi.org/10.24432/C5BW33); the replay has no live analytics accounts or customer rows.
+
+## Visual evidence
+
+No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+
 [Professional case study](https://app.notion.com/p/43298b9d1809814386dddbb780390bea)
 
-## Run the local demonstration
+## Sources and redistribution
 
-Requires Python 3.12 and a browser. It uses the Python standard library.
-From this directory run:
+Private review snapshot; no public distribution license is granted here.
 
-```sh
-python3.12 -B app.py --port 0
-```
-
-Open the printed loopback address and visit /journey. Use the included sample; no service credentials are needed.
-Press **Ctrl+C** in the terminal when done.
-
-## What to look for
-
-Make the denominator explicit at every stage of an engagement funnel. Compare the bundled event fixtures and export the aggregate.
-
-## Scope and attribution
-
-Synthetic event fixtures; the optional bundled UCI study is a purchase-only aggregate, not a browsing funnel. No customer event, sign-in or live tracking.
-
-See the included source notes for attribution and scope. This repository is for private review. No open-source license is granted by this snapshot.
+Included references: [DATA_SOURCES.md](DATA_SOURCES.md).
