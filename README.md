@@ -10,9 +10,7 @@ Make the denominator explicit at every stage of an engagement funnel. Compare th
 
 **Reproduce.** With Python 3.12 (including SQLite) and a browser, run `python3.12 -B app.py --port 0` from the repository root. At the printed address, open `/journey`, select the bundled fictional Journey sample and check the stage counts and percentages. Then inspect the separate purchase cohort report and export an aggregate. Stop with Ctrl+C. The checked historic purchase aggregate is attributed to [UCI Online Retail](https://doi.org/10.24432/C5BW33); the replay has no live analytics accounts or customer rows.
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study](https://app.notion.com/p/43298b9d1809814386dddbb780390bea)
 
