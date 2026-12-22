@@ -1,6 +1,6 @@
 # Engagement Tracker
 
-Make the denominator explicit at every stage of an engagement funnel. Compare the bundled event fixtures and export the aggregate.
+A funnel is only as honest as its denominator. Compare the bundled event fixtures, trace the eligible population through each stage and export the aggregate.
 
 ## How the funnel earns its denominators
 
@@ -12,10 +12,10 @@ Make the denominator explicit at every stage of an engagement funnel. Compare th
 
 ## Case study
 
-[Professional case study](https://app.notion.com/p/43298b9d1809814386dddbb780390bea)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
 
 Included references: [DATA_SOURCES.md](DATA_SOURCES.md).
